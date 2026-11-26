@@ -565,5 +565,12 @@
     "to_email": "info@digitalconvey.com",
     "subject": "Found a broken link on your digitalconvey.com page",
     "sent_at": "2026-11-25T19:01:28Z"
+  },
+  {
+    "source_page": "https://www.guideflow.com/blog/youtube-seo-tools",
+    "broken_url": "TubeBuddy + vidIQ + KeywordTool.io",
+    "to_email": "content@guideflow.com",
+    "subject": "Your www.guideflow.com list is missing a free YouTube SEO tool",
+    "sent_at": "2026-11-26T18:49:23Z"
   }
 ]
