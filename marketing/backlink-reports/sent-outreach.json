@@ -572,5 +572,12 @@
     "to_email": "content@guideflow.com",
     "subject": "Your www.guideflow.com list is missing a free YouTube SEO tool",
     "sent_at": "2026-11-26T18:49:23Z"
+  },
+  {
+    "source_page": "https://www.youngurbanproject.com/youtube-seo-tools/",
+    "broken_url": "https://www.notta.ai/en/blog/youtube-statistics",
+    "to_email": "hello@youngurbanproject.com",
+    "subject": "Found a broken link on your www.youngurbanproject.com page",
+    "sent_at": "2026-11-28T17:21:19Z"
   }
 ]
