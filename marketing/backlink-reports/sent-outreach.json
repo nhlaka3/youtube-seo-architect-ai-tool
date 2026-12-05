@@ -607,5 +607,12 @@
     "to_email": "info@scoopearth.com",
     "subject": "Suggestion for your scoopearth.com resource page",
     "sent_at": "2026-12-02T06:32:01Z"
+  },
+  {
+    "source_page": "https://vidiq.com/youtube-seo-tools/",
+    "broken_url": "https://www.semrush.com/apps/keyword-analytics-for-youtube/",
+    "to_email": "support@vidiq.com",
+    "subject": "Found a broken link on your vidiq.com page",
+    "sent_at": "2026-12-05T17:44:15Z"
   }
 ]
